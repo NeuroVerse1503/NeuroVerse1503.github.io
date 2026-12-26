@@ -1,0 +1,9 @@
+{
+  "notes": {
+    "starter-sqlora": {"target": "lm:gen:fine-tuning-and-lora", "text": "SQLoRA: I fine-tuned Qwen2.5-0.5B with LoRA to turn plain questions into SQL.", "starter": true, "at": 1798289600000},
+    "starter-kiro": {"target": "agent", "text": "Kiro: my voice agent for shopkeepers, built with LangGraph (Scaler Wispr hackathon).", "starter": true, "at": 1798289600001},
+    "starter-lumos": {"target": "lm:gen:vlms", "text": "Lumos: my photo editor where a VLM reads a plain-language command and outputs the edit settings.", "starter": true, "at": 1798289600002},
+    "starter-rag": {"target": "lm:gen:rag", "text": "RAG is a technique inside generative AI: fetch relevant text first, then let the LLM answer from it.", "starter": true, "at": 1798289600003}
+  },
+  "landmarks": {}
+}
