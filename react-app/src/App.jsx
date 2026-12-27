@@ -5,6 +5,7 @@ import { EffectComposer, Bloom, Vignette } from '@react-three/postprocessing'
 import * as THREE from 'three'
 import { reg, sub, SUBS, ROOMS, roomKey, parentOf, targets, createStore } from './notes.js'
 import { Outside, Room, layoutOutside, layoutRoom } from './scenes.jsx'
+import MusicBox from './music.jsx'
 
 const reduce = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
 const mobile = typeof innerWidth === 'number' && innerWidth < 700
@@ -120,6 +121,7 @@ export default function App() {
       </div>
       <p id="status">{status}</p>
     </header>
+    <MusicBox />
     {room === 'ml' && <div id="doors">{SUBS.map(x => <button key={x.id} style={{ '--c': x.col }} onClick={() => go(x.id)}>{x.name}</button>)}<button style={{ '--c': reg('dl').col }} onClick={() => go('dl')}>Into Deep learning</button></div>}
     <p id="hint">{hint}{!room && <small>Models: Book Shelf by local.yany, Cauldron: The Witch's House by ReinoFeanor, Candle Holder and Pot of Coals by Eric Chadwick (CC BY 4.0); Lantern by Microsoft and skies from Poly Haven (CC0).</small>}</p>
 
